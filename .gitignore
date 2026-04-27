@@ -1,0 +1,56 @@
+# --- Virtual env & uv ---
+.venv/
+.python-version
+
+# --- Generated / runtime outputs (do not commit) ---
+generated_scripts/
+failed_urls.txt
+temp_audio*.m4a
+*.m4a
+*.log
+
+# --- Secrets & local env ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+pip-wheel-metadata/
+
+# --- Test / tooling caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Root scratch / paste notes (not part of the app) ---
+/doc
+/doc1
+test_gemma4.py

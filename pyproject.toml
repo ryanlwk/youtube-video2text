@@ -1,0 +1,11 @@
+[project]
+name = "youtube-video2text"
+version = "0.1.0"
+description = "YouTube video transcription and script generation tool"
+requires-python = ">=3.9"
+dependencies = [
+    "yt-dlp[default]",
+    "faster-whisper",
+    "ollama",
+    "ffmpeg-python",
+]
